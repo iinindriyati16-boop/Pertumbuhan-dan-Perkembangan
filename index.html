@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahan Ajar IPA Interaktif: Pertumbuhan dan Perkembangan Makhluk Hidup (Kelas IX SMP) | Ibu Iin Indriyati</title>
+    <style>
+        /* =========================================================================
+           1. VARIABEL PALET WARNA BIOLOGI (EMERALD / TEAL) & RESET OFFLINE-READY
+           ========================================================================= */
+        :root {
+            --emerald-dark: #064e3b;
+            --emerald-main: #059669;
+            --emerald-bright: #10b981;
+            --emerald-light: #ecfdf5;
+            --emerald-border: #a7f3d0;
+
+            --teal-dark: #115e59;
+            --teal-main: #0d9488;
+            --teal-light: #f0fdfa;
+            --teal-border: #99f6e4;
+
+            --amber-dark: #78350f;
+            --amber-main: #d97706;
+            --amber-light: #fffbeb;
+            --amber-border: #fde68a;
+
+            --indigo-dark: #1e1b4b;
+            --indigo-main: #4f46e5;
+            --indigo-light: #eef2ff;
+            --indigo-border: #c7d2fe;
+
+            --rose-dark: #881337;
+            --rose-main: #e11d48;
+            --rose-light: #fff1f2;
+            --rose-border: #fecdd3;
+
+            --bg-page: #f4fbf8;
+            --card-white: #ffffff;
+            --text-dark: #0f172a;
+            --text-body: #334155;
+            --text-muted: #64748b;
+            --border-subtle: #d1fae5;
+
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-sm: 0 4px 16px rgba(6, 78, 59, 0.06);
+            --shadow-md: 0 12px 28px rgba(5, 150, 105, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-page);
+            background-image: radial-gradient(circle at 8% 12%, rgba(16, 185, 129, 0.08) 0%, transparent 45%),
+                              radial-gradient(circle at 92% 88%, rgba(13, 148, 136, 0.08) 0%, transparent 45%);
+            color: var(--text-body);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1160px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* =========================================================================
+           2. HEADER, IDENTITAS GURU & NAVIGASI 4 TAB INTERAKTIF
+           ========================================================================= */
+        header {
+            background: linear-gradient(125deg, #064e3b 0%, #059669 52%, #0d9488 100%);
+            color: #ffffff;
+            padding: 1.2rem 1rem 1rem;
+            box-shadow: 0 4px 22px rgba(6, 78, 59, 0.28);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .brand-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1.5px solid rgba(255, 255, 255, 0.42);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.9rem;
+            flex-shrink: 0;
+        }
+
+        .meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .meta-pill {
+            display: inline-block;
+            background: rgba(6, 78, 59, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            padding: 0.14rem 0.68rem;
+            border-radius: 999px;
+            font-size: 0.71rem;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            color: #d1fae5;
+        }
+
+        .header-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #ffffff;
+        }
+
+        .teacher-credit {
+            font-size: 0.86rem;
+            margin-top: 0.25rem;
+            color: #ecfdf5;
+        }
+
+        .teacher-credit strong {
+            background: #fef08a;
+            color: #064e3b;
+            padding: 0.14rem 0.65rem;
+            border-radius: 6px;
+            font-weight: 800;
+        }
+
+        .btn-print {
+            background: rgba(255, 255, 255, 0.16);
+            color: #ffffff;
+            border: 1.5px solid rgba(255, 255, 255, 0.52);
+            padding: 0.6rem 1.05rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #ffffff;
+            color: var(--emerald-dark);
+        }
+
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            background: rgba(6, 78, 59, 0.38);
+            padding: 0.4rem;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.24);
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: #d1fae5;
+            padding: 0.68rem 0.7rem;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: var(--emerald-dark);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* =========================================================================
+           3. KARTU MATERI, CALLOUT & KOMPONEN INTERAKTIF TAB 1
+           ========================================================================= */
+        main {
+            flex: 1;
+            padding: 1.75rem 1rem 3rem;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--card-white);
+            border-radius: var(--radius-lg);
+            padding: 1.55rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            margin-bottom: 1.5rem;
+        }
+
+        .pill {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.24rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-emerald { background: var(--emerald-light); color: var(--emerald-main); border: 1px solid var(--emerald-border); }
+        .pill-teal { background: var(--teal-light); color: var(--teal-main); border: 1px solid var(--teal-border); }
+        .pill-amber { background: var(--amber-light); color: var(--amber-main); border: 1px solid var(--amber-border); }
+        .pill-indigo { background: var(--indigo-light); color: var(--indigo-main); border: 1px solid var(--indigo-border); }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.35rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .callout-emerald {
+            background: var(--emerald-light);
+            border: 1.5px solid var(--emerald-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: var(--emerald-dark);
+        }
+
+        .callout-teal {
+            background: var(--teal-light);
+            border: 1.5px solid var(--teal-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: var(--teal-dark);
+        }
+
+        .callout-amber {
+            background: var(--amber-light);
+            border: 1.5px solid var(--amber-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: var(--amber-dark);
+        }
+
+        .callout-indigo {
+            background: var(--indigo-light);
+            border: 1.5px solid var(--indigo-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: var(--indigo-dark);
+        }
+
+        .bio-list {
+            font-size: 0.86rem;
+            padding-left: 1.15rem;
+            margin-top: 0.45rem;
+        }
+
+        .bio-list li {
+            margin-bottom: 0.32rem;
+        }
+
+        /* Kartu Interaktif Dapat Diklik */
+        .interactive-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.85rem;
+            margin-top: 0.85rem;
+        }
+
+        .click-concept-card {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 13px;
+            padding: 0.9rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .click-concept-card:hover {
+            border-color: var(--emerald-main);
+            background: var(--emerald-light);
+            transform: translateY(-2px);
+        }
+
+        .click-concept-card.active {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.16);
+        }
+
+        .click-concept-card strong {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--emerald-dark);
+        }
+
+        .click-concept-card span {
+            font-size: 0.77rem;
+            color: var(--text-muted);
+        }
+
+        .detail-drawer {
+            margin-top: 0.85rem;
+            background: #064e3b;
+            color: #ecfdf5;
+            border-radius: 13px;
+            padding: 1.1rem 1.25rem;
+            font-size: 0.88rem;
+            border: 1.5px solid #10b981;
+            animation: fadeIn 0.25s ease;
+        }
+
+        .detail-drawer h4 {
+            color: #fef08a;
+            font-size: 0.98rem;
+            margin-bottom: 0.35rem;
+        }
+
+        /* =========================================================================
+           4. TAB 2: LAB VIRTUAL & SIMULASI INTERAKTIF
+           ========================================================================= */
+        .lab-panel {
+            background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 52%, #f0fdfa 100%);
+            border: 2px solid var(--emerald-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .sim-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 1.35rem;
+            margin-top: 1rem;
+            align-items: stretch;
+        }
+
+        .control-box {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 15px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .ctrl-group-label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--emerald-dark);
+            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .toggle-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        .toggle-opt {
+            background: #f1f5f9;
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+            padding: 0.58rem 0.65rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.18s;
+        }
+
+        .toggle-opt:hover {
+            border-color: var(--emerald-main);
+        }
+
+        .toggle-opt.active {
+            background: var(--emerald-main);
+            border-color: var(--emerald-main);
+            color: #ffffff;
+            box-shadow: 0 3px 10px rgba(5, 150, 105, 0.24);
+        }
+
+        .slider-box {
+            background: var(--teal-light);
+            border: 1px solid var(--teal-border);
+            border-radius: 11px;
+            padding: 0.8rem;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.4rem;
+            font-size: 0.84rem;
+            font-weight: 800;
+            color: var(--teal-dark);
+        }
+
+        .day-badge {
+            background: var(--emerald-dark);
+            color: #fef08a;
+            padding: 0.18rem 0.65rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            accent-color: var(--emerald-main);
+            cursor: pointer;
+        }
+
+        .sim-stage-dark {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 16px;
+            padding: 1.15rem;
+            border: 1.5px solid #334155;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.8rem;
+        }
+
+        .metric-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.55rem;
+        }
+
+        .metric-pill {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 10px;
+            padding: 0.55rem;
+            text-align: center;
+        }
+
+        .metric-pill span {
+            display: block;
+            font-size: 0.7rem;
+            color: #94a3b8;
+        }
+
+        .metric-pill strong {
+            font-size: 0.92rem;
+            color: #6ee7b7;
+        }
+
+        .sci-conclusion {
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid #10b981;
+            border-radius: 11px;
+            padding: 0.8rem;
+            font-size: 0.83rem;
+            color: #ecfdf5;
+        }
+
+        /* Simulasi 2: Metamorfosis Hewan */
+        .org-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.6rem;
+            margin: 0.85rem 0 1rem;
+        }
+
+        .org-btn {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.65rem 0.8rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+
+        .org-btn.active {
+            background: var(--teal-main);
+            border-color: var(--teal-main);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+        }
+
+        .org-btn strong {
+            display: block;
+            font-size: 0.88rem;
+        }
+
+        .org-btn span {
+            font-size: 0.74rem;
+            opacity: 0.88;
+        }
+
+        .stage-steps-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.55rem;
+            margin-bottom: 1rem;
+        }
+
+        .step-btn {
+            background: #f1f5f9;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 0.55rem;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: #334155;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+
+        .step-btn.active {
+            background: var(--amber-main);
+            border-color: var(--amber-main);
+            color: #ffffff;
+        }
+
+        .meta-viewer {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 16px;
+            padding: 1.25rem;
+            border: 1.5px solid #334155;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 1.25rem;
+            align-items: center;
+        }
+
+        /* =========================================================================
+           5. TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR HOTS & KONSEPTUAL)
+           ========================================================================= */
+        .ex-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .ex-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ex-num {
+            background: var(--emerald-dark);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 8px;
+        }
+
+        .ex-topic {
+            background: var(--teal-light);
+            color: var(--teal-dark);
+            border: 1px solid var(--teal-border);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .ex-q-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+
+        .btn-sol {
+            background: var(--emerald-main);
+            color: #ffffff;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-sol:hover {
+            background: var(--emerald-dark);
+        }
+
+        .ex-sol-box {
+            display: none;
+            margin-top: 1rem;
+            background: var(--emerald-light);
+            border-left: 4px solid var(--emerald-main);
+            border-radius: 0 12px 12px 0;
+            padding: 1rem 1.25rem;
+            font-size: 0.88rem;
+        }
+
+        .ex-sol-box.open {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .sol-step {
+            padding-bottom: 0.55rem;
+            margin-bottom: 0.55rem;
+            border-bottom: 1px solid var(--emerald-border);
+        }
+
+        .sol-step:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .sol-lbl {
+            font-weight: 800;
+            color: var(--emerald-dark);
+            display: inline-block;
+            min-width: 155px;
+        }
+
+        .final-ans-pill {
+            display: inline-block;
+            background: #ffffff;
+            border: 1.5px solid var(--emerald-main);
+            color: var(--emerald-dark);
+            padding: 0.3rem 0.75rem;
+            border-radius: 8px;
+            font-weight: 800;
+        }
+
+        /* =========================================================================
+           6. TAB 4: LATIHAN SOAL EVALUASI (10 BUTIR PILIHAN GANDA)
+           ========================================================================= */
+        .student-bar {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+            background: var(--emerald-light);
+            border: 1px solid var(--emerald-border);
+            padding: 1rem;
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .field-group input {
+            width: 100%;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9px;
+            border: 1px solid #6ee7b7;
+            font-size: 0.9rem;
+            background: #ffffff;
+        }
+
+        .progress-badge {
+            background: #ffffff;
+            border: 1.5px solid var(--emerald-main);
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--emerald-dark);
+            text-align: center;
+        }
+
+        .q-jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+            padding: 0.75rem;
+            background: #f1f5f9;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            align-items: center;
+        }
+
+        .q-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: #334155;
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .q-dot.answered {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            color: var(--emerald-dark);
+        }
+
+        .q-dot.ok {
+            background: var(--emerald-main);
+            border-color: var(--emerald-main);
+            color: #ffffff;
+        }
+
+        .q-dot.bad {
+            background: var(--rose-main);
+            border-color: var(--rose-main);
+            color: #ffffff;
+        }
+
+        .quiz-card {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.15rem;
+            scroll-margin-top: 155px;
+        }
+
+        .quiz-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-num-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+            color: var(--emerald-dark);
+        }
+
+        .quiz-num-label span {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: var(--emerald-light);
+            border: 1px solid var(--emerald-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quiz-q {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-bottom: 0.9rem;
+            white-space: pre-line;
+        }
+
+        .opts-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.88rem;
+            color: #334155;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover:not(:disabled) {
+            background: var(--emerald-light);
+            border-color: var(--emerald-bright);
+        }
+
+        .opt-btn.selected {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            color: var(--emerald-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.correct {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            color: var(--emerald-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.wrong {
+            background: var(--rose-light);
+            border-color: var(--rose-main);
+            color: var(--rose-dark);
+            font-weight: 700;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .opt-letter {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: #ffffff;
+            border: 1px solid #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .opt-btn.selected .opt-letter,
+        .opt-btn.correct .opt-letter {
+            background: var(--emerald-main);
+            color: #ffffff;
+            border-color: var(--emerald-main);
+        }
+
+        .opt-btn.wrong .opt-letter {
+            background: var(--rose-main);
+            color: #ffffff;
+            border-color: var(--rose-main);
+        }
+
+        .quiz-exp {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            background: var(--amber-light);
+            border: 1px solid var(--amber-border);
+            color: var(--amber-dark);
+        }
+
+        .quiz-exp.is-ok {
+            background: var(--emerald-light);
+            border-color: var(--emerald-border);
+            color: var(--emerald-dark);
+        }
+
+        .result-banner {
+            display: none;
+            background: linear-gradient(125deg, #064e3b 0%, #059669 52%, #0d9488 100%);
+            color: #ffffff;
+            border-radius: 18px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .result-banner.show {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.25rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .score-card {
+            background: #ffffff;
+            color: var(--emerald-dark);
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .score-card .big-score {
+            font-size: 2.75rem;
+            font-weight: 900;
+            line-height: 1.1;
+            display: block;
+        }
+
+        .quiz-footer-btns {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-submit-eval {
+            background: linear-gradient(90deg, var(--emerald-main), var(--teal-main));
+            color: #ffffff;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+        }
+
+        .btn-submit-eval:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-reset-eval {
+            background: #e2e8f0;
+            color: #1e293b;
+            border: none;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .warn-banner {
+            display: none;
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            color: #92400e;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 0.75rem;
+        }
+
+        /* =========================================================================
+           7. FOOTER, RESPONSIF & PRINT STYLESHEET
+           ========================================================================= */
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border-subtle);
+            padding: 1.25rem 1rem;
+            text-align: center;
+            font-size: 0.83rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 920px) {
+            .grid-2, .grid-3, .sim-grid, .meta-viewer {
+                grid-template-columns: 1fr;
+            }
+            .nav-tabs, .stage-steps-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .org-tabs {
+                grid-template-columns: 1fr;
+            }
+            .student-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            header, .nav-tabs, .btn-print, .quiz-footer-btns, .lab-panel, .q-jump-bar, footer {
+                display: none !important;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+            .card, .quiz-card, .ex-card {
+                box-shadow: none !important;
+                border: 1px solid #94a3b8 !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================================
+         HEADER & IDENTITAS PENYUSUN
+         ========================================================================= -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="brand-wrap">
+                    <div class="brand-icon" aria-hidden="true">🌱</div>
+                    <div>
+                        <div class="meta-badges">
+                            <span class="meta-pill">Ilmu Pengetahuan Alam (IPA)</span>
+                            <span class="meta-pill">Kelas IX SMP / Fase D • Kurikulum Merdeka</span>
+                        </div>
+                        <h1 class="header-title">Bahan Ajar IPA Interaktif — Pertumbuhan dan Perkembangan Makhluk Hidup</h1>
+                        <p class="teacher-credit">Penyusun: <strong>Iin Indriyati</strong></p>
+                    </div>
+                </div>
+                <button class="btn-print" onclick="window.print()" title="Cetak bahan ajar atau simpan sebagai PDF">
+                    🖨️ Cetak / Simpan PDF
+                </button>
+            </div>
+
+            <!-- Navigasi 4 Tab Interaktif -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+                    📘 1. Materi &amp; Konsep
+                </button>
+                <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+                    🔬 2. Lab Virtual &amp; Simulasi
+                </button>
+                <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+                    💡 3. Contoh Soal &amp; Pembahasan
+                </button>
+                <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+                    ✍️ 4. Latihan Soal (10 Butir)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         KONTEN UTAMA
+         ========================================================================= -->
+    <main class="container">
+
+        <!-- =====================================================================
+             TAB 1: MATERI & KONSEP
+             ===================================================================== -->
+        <section id="panel-1" class="tab-panel active">
+
+            <!-- 1. Perbedaan Pertumbuhan vs Perkembangan -->
+            <div class="card">
+                <span class="pill pill-emerald">1. Konsep Fundamental Biologi</span>
+                <h2>Perbedaan Pertumbuhan dan Perkembangan Makhluk Hidup</h2>
+                <p style="font-size: 0.9rem; margin-bottom: 1rem;">
+                    Meskipun berjalan beriringan pada setiap makhluk hidup, <strong>pertumbuhan</strong> dan <strong>perkembangan</strong> memiliki karakteristik ilmiah yang berbeda:
+                </p>
+
+                <div class="grid-2">
+                    <div class="callout-emerald">
+                        <h3>📏 Pertumbuhan (Growth)</h3>
+                        <ul class="bio-list">
+                            <li><strong>Sifat Kuantitatif:</strong> Dapat diukur secara langsung dengan alat ukur dan dinyatakan dalam satuan angka (cm, meter, gram, kg).</li>
+                            <li><strong>Perubahan Fisik:</strong> Terjadi pertambahan ukuran, volume, tinggi, berat/massa, serta jumlah sel akibat pembelahan sel (mitosis).</li>
+                            <li><strong>Irreversibel (Tidak Dapat Balik):</strong> Makhluk hidup yang sudah bertambah tinggi atau besar tidak dapat kembali ke ukuran semula.</li>
+                            <li><strong>Contoh:</strong> Tinggi kecambah bertambah dari 2 cm menjadi 15 cm; berat badan bayi naik dari 3,2 kg menjadi 8,5 kg.</li>
+                        </ul>
+                    </div>
+
+                    <div class="callout-teal">
+                        <h3>🌸 Perkembangan (Development)</h3>
+                        <ul class="bio-list">
+                            <li><strong>Sifat Kualitatif:</strong> Tidak dapat dinyatakan dengan angka ukuran fisik, melainkan diamati melalui perubahan fungsi organ dan kematangan biologis.</li>
+                            <li><strong>Menuju Kedewasaan:</strong> Proses pematangan fungsi sel, jaringan, dan organ tubuh hingga mampu bereproduksi.</li>
+                            <li><strong>Reversibel / Berulang:</strong> Tahapan kematangan fungsi (seperti siklus berbunga dan berbuah pada tumbuhan) dapat berulang setiap musim.</li>
+                            <li><strong>Contoh:</strong> Munculnya bunga dan buah pada tanaman mangga; matangnya organ reproduksi remaja saat pubertas; bayi belajar merangkak hingga berjalan.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Pertumbuhan & Perkembangan pada Tumbuhan -->
+            <div class="card">
+                <span class="pill pill-teal">2. Dunia Tumbuhan (Plantae)</span>
+                <h2>Pertumbuhan dan Perkembangan pada Tumbuhan</h2>
+
+                <!-- A. Tipe Perkecambahan & Pertumbuhan Primer vs Sekunder -->
+                <div class="grid-2" style="margin-top: 0.75rem;">
+                    <div class="callout-amber">
+                        <h3>🌱 Tipe Perkecambahan Biji</h3>
+                        <ul class="bio-list">
+                            <li><strong>Perkecambahan Epigeal:</strong> Kotiledon (keping biji) <strong>terangkat ke atas permukaan tanah</strong> akibat pemanjangan ruas batang di bawah kotiledon (<em>hipokotil</em>). Contoh: <strong>kacang hijau, kacang kedelai, bunga matahari</strong>.</li>
+                            <li><strong>Perkecambahan Hipogeal:</strong> Kotiledon <strong>tetap berada di dalam tanah</strong> karena ruas batang di atas kotiledon (<em>epikotil</em>) yang memanjang menembus tanah. Contoh: <strong>kacang kapri, jagung, padi, kelapa</strong>.</li>
+                        </ul>
+                    </div>
+
+                    <div class="callout-indigo">
+                        <h3>🌳 Pertumbuhan Primer vs Pertumbuhan Sekunder</h3>
+                        <ul class="bio-list">
+                            <li><strong>Pertumbuhan Primer:</strong> Pertambahan panjang akar dan tinggi batang akibat aktivitas sel-sel <strong>meristem apikal</strong> di ujung akar dan ujung batang.</li>
+                            <li><strong>Pertumbuhan Sekunder:</strong> Pertambahan diameter (membesarnya) batang dan akar akibat pembelahan <strong>meristem lateral (kambium vaskuler dan kambium gabus)</strong> pada tumbuhan dikotil dan Gymnospermae, yang membentuk <strong>lingkar tahun</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- B. Kartu Interaktif Faktor Internal (Hormon Fitohormon) & Faktor Eksternal -->
+                <h3 style="margin-top: 1.35rem;">🧬 Faktor Internal (Hormon Tumbuhan) &amp; Faktor Eksternal (Klik Kartu untuk Detail)</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">
+                    Klik salah satu kartu hormon tumbuhan atau faktor lingkungan di bawah ini untuk membuka fungsi dan contoh penerapannya:
+                </p>
+
+                <div class="interactive-card-grid" id="plant-factors-grid">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="detail-drawer" id="plant-factor-detail">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+            <!-- 3. Pertumbuhan & Perkembangan pada Hewan dan Manusia -->
+            <div class="card">
+                <span class="pill pill-indigo">3. Dunia Hewan (Animalia) &amp; Manusia</span>
+                <h2>Pertumbuhan dan Perkembangan pada Hewan dan Manusia</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Klik masing-masing kartu konsep di bawah ini untuk membedah tahapan fase embrionik, metamorfosis, metagenesis, hingga tahapan perkembangan manusia:
+                </p>
+
+                <div class="interactive-card-grid" id="animal-concepts-grid">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="detail-drawer" id="animal-concept-detail" style="background: #1e1b4b; border-color: #6366f1;">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 2: LAB VIRTUAL & SIMULASI INTERAKTIF
+             ===================================================================== -->
+        <section id="panel-2" class="tab-panel">
+
+            <!-- SIMULASI 1: EKSPERIMEN PERKECAMBAHAN & ETIOLASI BIJI KACANG HIJAU -->
+            <div class="lab-panel">
+                <span class="pill pill-emerald">Simulasi Laboratorium 1</span>
+                <h2>Eksperimen Virtual Perkecambahan &amp; Etiolasi Biji</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Atur variabel perlakuan percobaan (<strong>Cahaya</strong>, <strong>Kelembapan Air</strong>, dan <strong>Tipe Perkecambahan</strong>), lalu geser pengatur <strong>Hari ke-0 s.d. Hari ke-10</strong> untuk mengamati respons pertumbuhan kecambah dan grafik tingginya!
+                </p>
+
+                <div class="sim-grid">
+                    <!-- Panel Kontrol Variabel Percobaan -->
+                    <div class="control-box">
+                        <div>
+                            <span class="ctrl-group-label">1. Variabel Kondisi Cahaya</span>
+                            <div class="toggle-pair">
+                                <button class="toggle-opt active" id="btn-light-terang" onclick="setSeedVar('light', 'terang')">☀️ Terang (Cukup Cahaya)</button>
+                                <button class="toggle-opt" id="btn-light-gelap" onclick="setSeedVar('light', 'gelap')">🌑 Gelap (Tanpa Cahaya)</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="ctrl-group-label">2. Variabel Kelembapan Air (Kapas)</span>
+                            <div class="toggle-pair">
+                                <button class="toggle-opt active" id="btn-water-cukup" onclick="setSeedVar('water', 'cukup')">💧 Basah / Lembap</button>
+                                <button class="toggle-opt" id="btn-water-kering" onclick="setSeedVar('water', 'kering')">🏜️ Kering (Tanpa Air)</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="ctrl-group-label">3. Tipe Perkecambahan Biji</span>
+                            <div class="toggle-pair">
+                                <button class="toggle-opt active" id="btn-type-epigeal" onclick="setSeedVar('type', 'epigeal')">🌱 Epigeal (Kacang Hijau)</button>
+                                <button class="toggle-opt" id="btn-type-hipogeal" onclick="setSeedVar('type', 'hipogeal')">🌽 Hipogeal (Jagung/Kapri)</button>
+                            </div>
+                        </div>
+
+                        <div class="slider-box">
+                            <div class="slider-header">
+                                <span>⏱️ Waktu Pengamatan:</span>
+                                <span class="day-badge" id="seed-day-badge">Hari ke-5</span>
+                            </div>
+                            <input type="range" id="seed-day-slider" min="0" max="10" step="1" value="5" oninput="updateSeedSimulation()">
+                            <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--teal-dark); font-weight: 700; margin-top: 0.25rem;">
+                                <span>Hari 0 (Biji)</span>
+                                <span>Hari 5</span>
+                                <span>Hari 10</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panggung Visualisasi SVG Tanaman + Grafik Pertumbuhan -->
+                    <div class="sim-stage-dark">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 0.82rem; font-weight: 800; color: #6ee7b7;" id="sim-env-label">Wadah Terang &amp; Lembap • Tipe Epigeal</span>
+                            <span style="font-size: 0.75rem; background: rgba(255,255,255,0.12); padding: 0.2rem 0.6rem; border-radius: 6px;" id="sim-status-tag">Pertumbuhan Normal</span>
+                        </div>
+
+                        <svg id="seed-sim-svg" viewBox="0 0 460 220" width="100%" height="215">
+                            <!-- Diisi otomatis via JS -->
+                        </svg>
+
+                        <div class="metric-strip">
+                            <div class="metric-pill">
+                                <span>Tinggi Batang</span>
+                                <strong id="metric-height">7,5 cm</strong>
+                            </div>
+                            <div class="metric-pill">
+                                <span>Warna &amp; Kondisi Daun</span>
+                                <strong id="metric-leaf">Hijau Segar Lebar</strong>
+                            </div>
+                            <div class="metric-pill">
+                                <span>Posisi Kotiledon</span>
+                                <strong id="metric-coty">Terangkat di Atas Tanah</strong>
+                            </div>
+                        </div>
+
+                        <div class="sci-conclusion" id="seed-sci-conclusion">
+                            <!-- Diisi otomatis via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULASI 2: SIKLUS HIDUP & METAMORFOSIS HEWAN INTERAKTIF -->
+            <div class="lab-panel" style="background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 55%, #fffbeb 100%); border-color: var(--teal-border);">
+                <span class="pill pill-teal">Simulasi Laboratorium 2</span>
+                <h2>Simulasi Siklus Hidup &amp; Metamorfosis Hewan</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Pilih hewan di bawah ini untuk membandingkan perbedaan <strong>Metamorfosis Sempurna (Holometabola)</strong>, <strong>Metamorfosis Tidak Sempurna (Hemimetabola)</strong>, dan <strong>Metamorfosis Amfibi</strong> tahap demi tahap!
+                </p>
+
+                <div class="org-tabs">
+                    <button class="org-btn active" id="org-btn-kupu" onclick="selectMetamorphOrg('kupu')">
+                        <strong>🦋 1. Kupu-Kupu</strong>
+                        <span>Metamorfosis Sempurna (4 Tahap)</span>
+                    </button>
+                    <button class="org-btn" id="org-btn-belalang" onclick="selectMetamorphOrg('belalang')">
+                        <strong>🦗 2. Belalang</strong>
+                        <span>Metamorfosis Tidak Sempurna (3 Tahap)</span>
+                    </button>
+                    <button class="org-btn" id="org-btn-katak" onclick="selectMetamorphOrg('katak')">
+                        <strong>🐸 3. Katak</strong>
+                        <span>Metamorfosis Sempurna Amfibi (4 Tahap)</span>
+                    </button>
+                </div>
+
+                <div class="stage-steps-row" id="meta-steps-row">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="meta-viewer" id="meta-viewer">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR HOTS & KONSEPTUAL)
+             ===================================================================== -->
+        <section id="panel-3" class="tab-panel">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+                    <div>
+                        <span class="pill pill-emerald">Panduan Analisis Konsep &amp; HOTS</span>
+                        <h2>Contoh Soal &amp; Pembahasan Lengkap (5 Butir Soal)</h2>
+                        <p style="font-size: 0.88rem; color: var(--text-muted);">
+                            Klik tombol <strong>"Lihat Pembahasan Langkah demi Langkah"</strong> pada setiap soal untuk mempelajari analisis data dan penyelesaiannya.
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all" onclick="toggleAllExamples()">Buka Semua Pembahasan</button>
+                </div>
+
+                <div id="examples-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 4: LATIHAN SOAL EVALUASI (10 BUTIR PILIHAN GANDA)
+             ===================================================================== -->
+        <section id="panel-4" class="tab-panel">
+            <div class="card">
+                <span class="pill pill-teal">Evaluasi Mandiri Siswa</span>
+                <h2>Latihan Soal Evaluasi — Pertumbuhan &amp; Perkembangan (10 Butir)</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+                    Isikan Nama Siswa dan Kelas terlebih dahulu, kerjakan seluruh 10 butir soal pilihan ganda, lalu tekan <strong>"Periksa Nilai &amp; Pembahasan"</strong>.
+                </p>
+
+                <!-- Identitas Siswa -->
+                <div class="student-bar">
+                    <div class="field-group">
+                        <label for="siswa-nama">Nama Siswa:</label>
+                        <input type="text" id="siswa-nama" placeholder="Ketik nama lengkapmu...">
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-kelas">Kelas:</label>
+                        <input type="text" id="siswa-kelas" placeholder="Contoh: IX-C">
+                    </div>
+                    <div class="progress-badge">
+                        Terjawab: <span id="quiz-progress-lbl">0 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Navigasi Nomor Soal -->
+                <div class="q-jump-bar" id="q-jump-bar">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Banner Hasil Nilai -->
+                <div class="result-banner" id="result-banner">
+                    <div>
+                        <span class="meta-pill">Hasil Evaluasi IPA • Penyusun: Iin Indriyati</span>
+                        <h2 style="color: #ffffff; margin-top: 0.35rem;" id="result-predikat">Sangat Baik!</h2>
+                        <p style="font-size: 0.9rem; color: #ecfdf5;" id="result-student">Siswa: -</p>
+                        <p style="font-size: 0.86rem; color: #fef08a; margin-top: 0.3rem;" id="result-stats">
+                            Jawaban Benar: 0 | Jawaban Salah: 0
+                        </p>
+                    </div>
+                    <div class="score-card">
+                        <span style="font-size: 0.72rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Nilai Akhir</span>
+                        <span class="big-score" id="result-score">100</span>
+                        <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Skala 0 &ndash; 100</span>
+                    </div>
+                </div>
+
+                <!-- Daftar 10 Soal -->
+                <div id="quiz-list-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="warn-banner" id="quiz-warn"></div>
+
+                <!-- Tombol Aksi -->
+                <div class="quiz-footer-btns">
+                    <button class="btn-reset-eval" onclick="resetQuiz()">🔄 Ulangi Latihan</button>
+                    <button class="btn-submit-eval" id="btn-submit-eval" onclick="gradeQuiz()">🎯 Periksa Nilai &amp; Pembahasan</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================================
+         FOOTER RESMI
+         ========================================================================= -->
+    <footer>
+        <div class="container">
+            <p><strong>Bahan Ajar IPA Interaktif — Pertumbuhan dan Perkembangan Makhluk Hidup (Kelas IX SMP / Fase D)</strong> • Penyusun: <strong>Iin Indriyati</strong></p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         JAVASCRIPT LOGIKA INTERAKTIF, SIMULASI BIOLOGI & EVALUASI
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // 1. NAVIGASI TAB UTAMA
+        // =========================================================================
+        function switchTab(idx) {
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`panel-${i}`).classList.remove('active');
+                document.getElementById(`tab-btn-${i}`).classList.remove('active');
+            }
+            document.getElementById(`panel-${idx}`).classList.add('active');
+            document.getElementById(`tab-btn-${idx}`).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function fmtID(num, dec = 1) {
+            return num.toFixed(dec).replace('.', ',');
+        }
+
+        // =========================================================================
+        // 2. TAB 1: KARTU KONSEP INTERAKTIF (TUMBUHAN & HEWAN/MANUSIA)
+        // =========================================================================
+        const plantFactorsData = [
+            {
+                title: "🧬 Gen (Faktor Internal)",
+                tag: "Pembawa Sifat Bawaan",
+                detail: "Gen merupakan substansi pembawa sifat menurun yang diwariskan dari induk kepada keturunannya. Gen mengatur seluruh proses sintesis enzim, bentuk morfologi daun, tinggi maksimal batang, hingga kualitas rasa buah."
+            },
+            {
+                title: "🌿 Hormon Auksin",
+                tag: "Pemanjangan Sel & Dominansi Apikal",
+                detail: "Berfungsi merangsang pemanjangan sel-sel di ujung batang dan akar, memicu pembentukan akar lateral, serta dominansi apikal. Kerja auksin dihambat oleh cahaya matahari sehingga bagian batang yang gelap memiliki konsentrasi auksin lebih tinggi dan tumbuh lebih cepat (membelok ke arah cahaya / fototropisme)."
+            },
+            {
+                title: "🌾 Hormon Giberelin",
+                tag: "Perkecambahan & Pemanjangan Ruas",
+                detail: "Berperan mematahkan masa dormansi biji sehingga biji segera berkecambah, merangsang pemanjangan ruas-ruas batang (mencegah tanaman kerdil), serta memicu pembungaan dan pembentukan buah tanpa biji (partenokarpi)."
+            },
+            {
+                title: "🍃 Hormon Sitokinin",
+                tag: "Pembelahan Sel (Sitokinesis)",
+                detail: "Bekerja sama dengan auksin untuk memacu pembelahan sel (sitokinesis), merangsang pertumbuhan tunas samping (cabang), serta menghambat proses penuaan (senescence) daun agar tetap hijau segar."
+            },
+            {
+                title: "🍂 Asam Absisat (ABA)",
+                tag: "Hormon Penghambat / Stres Lingkungan",
+                detail: "Berfungsi menghambat pertumbuhan saat kondisi lingkungan tidak menguntungkan (kekeringan/musim dingin), mempertahankan dormansi biji agar tidak tumbuh sebelum waktunya, serta memicu pengguguran daun dan penutupan stomata saat kekurangan air."
+            },
+            {
+                title: "🍌 Gas Etilen",
+                tag: "Pematangan Buah",
+                detail: "Satu-satunya hormon tumbuhan berwujud gas yang berperan mempercepat pematangan buah (mengubah pati menjadi gula dan melunakkan dinding sel buah) serta memicu penebalan batang."
+            },
+            {
+                title: "☀️ Faktor Eksternal (Cahaya, Air, Suhu, Nutrisi)",
+                tag: "Faktor Lingkungan",
+                detail: "• Air: Mengaktifkan enzim-enzim perkecambahan (imbibisi) dan pelarut zat hara.\n• Cahaya: Diperlukan untuk fotosintesis, namun cahaya berlebih menguraikan auksin. Kekurangan cahaya menyebabkan etiolasi.\n• Suhu: Memengaruhi kerja enzim (suhu optimum tumbuhan tropis sekitar 25–30 °C).\n• Nutrisi (Unsur Hara): Unsur makro (N, P, K, Ca, Mg, S) dan unsur mikro (Fe, Mn, Zn, B) sebagai bahan penyusun sel dan klorofil."
+            }
+        ];
+
+        function renderPlantFactors() {
+            const grid = document.getElementById('plant-factors-grid');
+            grid.innerHTML = plantFactorsData.map((item, idx) => `
+                <button class="click-concept-card ${idx === 0 ? 'active' : ''}" id="pf-card-${idx}" onclick="selectPlantFactor(${idx})">
+                    <strong>${item.title}</strong>
+                    <span>${item.tag}</span>
+                </button>
+            `).join('');
+            selectPlantFactor(0);
+        }
+
+        function selectPlantFactor(idx) {
+            plantFactorsData.forEach((_, i) => {
+                document.getElementById(`pf-card-${i}`).classList.toggle('active', i === idx);
+            });
+            const item = plantFactorsData[idx];
+            document.getElementById('plant-factor-detail').innerHTML = `
+                <h4>${item.title} — ${item.tag}</h4>
+                <p style="white-space: pre-line;">${item.detail}</p>
+            `;
+        }
+
+        const animalConceptsData = [
+            {
+                title: "🥚 Fase Embrionik Hewan & Manusia",
+                tag: "Zigot → Morula → Blastula → Gastrula → Organogenesis",
+                detail: "Dimulai setelah fertilisasi membentuk zigot (1 sel diploid). Zigot membelah secara mitosis menjadi bola sel padat (Morula), lalu membentuk rongga blastosol (Blastula), berlekuk membentuk 3 lapisan embrionik: ektoderm, mesoderm, dan endoderm (Gastrula), hingga pembentukan berbagai organ tubuh (Organogenesis)."
+            },
+            {
+                title: "🦋 Metamorfosis Sempurna (Holometabola)",
+                tag: "Telur → Larva → Pupa (Kepompong) → Imago",
+                detail: "Mengalami perubahan bentuk tubuh yang sangat berbeda di setiap tahapannya dan melewati fase istirahat/transisi berupa pupa (kepompong). Contoh: Kupu-kupu, nyamuk, lalat, lebah, kumbang, dan katak."
+            },
+            {
+                title: "🦗 Metamorfosis Tidak Sempurna (Hemimetabola)",
+                tag: "Telur → Nimfa → Imago (Dewasa)",
+                detail: "Tidak mengalami tahap larva maupun pupa. Hewan muda yang menetas disebut Nimfa yang bentuknya sudah mirip hewan dewasa, hanya ukurannya lebih kecil dan belum memiliki sayap/organ reproduksi matang. Contoh: Belalang, kecoa, jangkrik, dan capung."
+            },
+            {
+                title: "🪼 Metagenesis (Pergiliran Keturunan)",
+                tag: "Fase Generatif (Seksual) & Fase Vegetatif (Aseksual)",
+                detail: "Pergiliran daur hidup antara fase berkembang biak secara kawin (generatif) dan tak kawin (vegetatif). Pada ubur-ubur (Aurelia): fase polip menempel di dasar laut (aseksual) bergantian dengan fase medusa yang berenang bebas (seksual). Terjadi pula pada tumbuhan lumut (fase gametofit dominan) dan tumbuhan paku (fase sporofit dominan)."
+            },
+            {
+                title: "🧑 Tahapan Perkembangan Manusia & Pubertas",
+                tag: "Balita → Anak-anak → Remaja (Pubertas) → Dewasa → Lansia",
+                detail: "Masa Remaja ditandai oleh Pubertas akibat aktifnya hormon reproduksi (Testosteron pada laki-laki; Estrogen & Progesteron pada perempuan):\n• Ciri Kelamin Primer: Laki-laki mulai memproduksi sperma (ditandai mimpi basah); perempuan mulai memproduksi sel telur/ovum (ditandai menstruasi).\n• Ciri Kelamin Sekunder: Laki-laki tumbuh jakun, suara membesar, dada bidang, tumbuh kumis/jenggot; perempuan payudara membesar, pinggul melebar, suara melengking."
+            }
+        ];
+
+        function renderAnimalConcepts() {
+            const grid = document.getElementById('animal-concepts-grid');
+            grid.innerHTML = animalConceptsData.map((item, idx) => `
+                <button class="click-concept-card ${idx === 0 ? 'active' : ''}" id="ac-card-${idx}" onclick="selectAnimalConcept(${idx})">
+                    <strong>${item.title}</strong>
+                    <span>${item.tag}</span>
+                </button>
+            `).join('');
+            selectAnimalConcept(0);
+        }
+
+        function selectAnimalConcept(idx) {
+            animalConceptsData.forEach((_, i) => {
+                document.getElementById(`ac-card-${i}`).classList.toggle('active', i === idx);
+            });
+            const item = animalConceptsData[idx];
+            document.getElementById('animal-concept-detail').innerHTML = `
+                <h4>${item.title} — ${item.tag}</h4>
+                <p style="white-space: pre-line;">${item.detail}</p>
+            `;
+        }
+
+        // =========================================================================
+        // 3. TAB 2 - SIMULASI 1: PERKECAMBAHAN & ETIOLASI BIJI KACANG HIJAU
+        // =========================================================================
+        const seedSimState = {
+            light: 'terang', // 'terang' | 'gelap'
+            water: 'cukup',  // 'cukup' | 'kering'
+            type: 'epigeal'  // 'epigeal' | 'hipogeal'
+        };
+
+        function setSeedVar(key, val) {
+            seedSimState[key] = val;
+            if (key === 'light') {
+                document.getElementById('btn-light-terang').classList.toggle('active', val === 'terang');
+                document.getElementById('btn-light-gelap').classList.toggle('active', val === 'gelap');
+            } else if (key === 'water') {
+                document.getElementById('btn-water-cukup').classList.toggle('active', val === 'cukup');
+                document.getElementById('btn-water-kering').classList.toggle('active', val === 'kering');
+            } else if (key === 'type') {
+                document.getElementById('btn-type-epigeal').classList.toggle('active', val === 'epigeal');
+                document.getElementById('btn-type-hipogeal').classList.toggle('active', val === 'hipogeal');
+            }
+            updateSeedSimulation();
+        }
+
+        function updateSeedSimulation() {
+            const day = parseInt(document.getElementById('seed-day-slider').value, 10);
+            document.getElementById('seed-day-badge').textContent = `Hari ke-${day}`;
+
+            const { light, water, type } = seedSimState;
+            const lightTxt = light === 'terang' ? 'Terang' : 'Gelap';
+            const waterTxt = water === 'cukup' ? 'Lembap' : 'Kering';
+            const typeTxt = type === 'epigeal' ? 'Epigeal (Kacang Hijau)' : 'Hipogeal (Jagung/Kapri)';
+
+            document.getElementById('sim-env-label').textContent = `Wadah ${lightTxt} & ${waterTxt} • Tipe ${typeTxt}`;
+
+            // Perhitungan Tinggi Batang (cm) dan Data Kurva 0-10 hari
+            let heights = [];
+            for (let d = 0; d <= 10; d++) {
+                if (water === 'kering') {
+                    heights.push(0);
+                } else if (d === 0) {
+                    heights.push(0);
+                } else if (light === 'terang') {
+                    // Pertumbuhan normal kokoh: ~1.5 cm per hari
+                    heights.push(Number((d * 1.45).toFixed(1)));
+                } else {
+                    // Etiolasi di tempat gelap: memanjang sangat cepat ~2.8 cm per hari
+                    heights.push(Number((d * 2.85).toFixed(1)));
+                }
+            }
+
+            const currentH = heights[day];
+            document.getElementById('metric-height').textContent = `${fmtID(currentH, 1)} cm`;
+
+            const statusTag = document.getElementById('sim-status-tag');
+            const leafMetric = document.getElementById('metric-leaf');
+            const cotyMetric = document.getElementById('metric-coty');
+            const conclusionBox = document.getElementById('seed-sci-conclusion');
+
+            if (water === 'kering') {
+                statusTag.textContent = "Dormansi (Tidak Berkecambah)";
+                statusTag.style.background = "rgba(239, 68, 68, 0.25)";
+                statusTag.style.color = "#fca5a5";
+                leafMetric.textContent = "Belum Muncul";
+                cotyMetric.textContent = "Biji Kering di Tanah";
+                conclusionBox.innerHTML = `<strong>Kesimpulan Ilmiah:</strong> Tanpa air (kondisi kering), proses <em>imbibisi</em> tidak terjadi sehingga enzim-enzim di dalam biji tetap tidak aktif (dormansi) dan biji <strong>gagal berkecambah</strong> meskipun berada di tempat ${lightTxt.toLowerCase()}.`;
+            } else if (light === 'gelap') {
+                statusTag.textContent = "Gejala Etiolasi!";
+                statusTag.style.background = "rgba(245, 158, 11, 0.28)";
+                statusTag.style.color = "#fde047";
+                leafMetric.textContent = day >= 2 ? "Kuning Pucat & Kecil" : "Belum Mekar";
+                cotyMetric.textContent = type === 'epigeal' ? (day >= 2 ? "Terangkat di Atas Tanah" : "Mulai Terdorong") : "Tetap di Bawah Tanah";
+                conclusionBox.innerHTML = `<strong>Kesimpulan Ilmiah (Etiolasi):</strong> Di tempat gelap, hormon <strong>auksin tidak terurai oleh cahaya</strong> sehingga pemanjangan sel batang berlangsung sangat cepat (tinggi mencapai ${fmtID(currentH, 1)} cm pada hari ke-${day}). Namun batang lemah/melengkung dan daun berwarna <strong>kuning pucat (klorosis)</strong> karena tidak terbentuk klorofil tanpa cahaya matahari.`;
+            } else {
+                statusTag.textContent = "Pertumbuhan Normal & Sehat";
+                statusTag.style.background = "rgba(16, 185, 129, 0.25)";
+                statusTag.style.color = "#6ee7b7";
+                leafMetric.textContent = day >= 2 ? "Hijau Segar & Lebar" : "Mulai Tumbuh";
+                cotyMetric.textContent = type === 'epigeal' ? (day >= 2 ? "Terangkat di Atas Tanah" : "Mulai Terdorong") : "Tetap di Bawah Tanah";
+                conclusionBox.innerHTML = `<strong>Kesimpulan Ilmiah:</strong> Cahaya matahari mengendalikan kerja hormon auksin agar pemanjangan batang seimbang dan mengaktifkan pembentukan <strong>klorofil</strong> sehingga daun berwarna hijau segar serta batang tumbuh tegak kokoh. ${type === 'epigeal' ? 'Pada perkecambahan <strong>epigeal</strong>, hipokotil memanjang sehingga kotiledon terangkat ke atas tanah.' : 'Pada perkecambahan <strong>hipogeal</strong>, epikotil memanjang sehingga kotiledon tetap tertinggal di dalam tanah.'}`;
+            }
+
+            // Render SVG Tanaman (kiri: x=0..225) & Grafik Tinggi Batang (kanan: x=240..450)
+            const skyBg = light === 'terang' ? '#1e293b' : '#020617';
+            const sunIcon = light === 'terang'
+                ? `<circle cx="38" cy="34" r="14" fill="#facc15" />
+                   <circle cx="38" cy="34" r="20" fill="#facc15" fill-opacity="0.22" />`
+                : `<path d="M 34 24 A 11 11 0 1 0 46 38 A 9 9 0 1 1 34 24 Z" fill="#94a3b8" />`;
+
+            const groundY = 168;
+            const stemColor = light === 'terang' ? '#10b981' : '#fde047';
+            const leafColor = light === 'terang' ? '#22c55e' : '#eab308';
+            const maxPxHeight = 118;
+            const stemPx = water === 'kering' ? 0 : Math.min(maxPxHeight, (currentH / 28.5) * maxPxHeight);
+
+            let plantSvg = '';
+            if (water === 'kering' || day === 0) {
+                // Biji utuh di permukaan/dalam tanah
+                plantSvg = `
+                    <ellipse cx="115" cy="${type === 'epigeal' ? groundY - 4 : groundY + 12}" rx="10" ry="6" fill="#854d0e" stroke="#fef08a" stroke-width="1.2" />
+                `;
+            } else {
+                // Akar tumbuh ke bawah
+                const rootLen = Math.min(34, day * 3.4);
+                plantSvg += `
+                    <path d="M 115 ${groundY} Q 112 ${groundY + rootLen * 0.5} 115 ${groundY + rootLen}" fill="none" stroke="#e2e8f0" stroke-width="2" />
+                    <path d="M 114 ${groundY + rootLen * 0.4} L 103 ${groundY + rootLen * 0.8}" fill="none" stroke="#cbd5e1" stroke-width="1.3" />
+                    <path d="M 116 ${groundY + rootLen * 0.5} L 127 ${groundY + rootLen * 0.85}" fill="none" stroke="#cbd5e1" stroke-width="1.3" />
+                `;
+
+                const topY = groundY - stemPx;
+                const curveX = light === 'gelap' ? 115 + Math.min(26, day * 2.5) : 115;
+
+                // Batang utama (lurus jika terang, melengkung tinggi jika etiolasi gelap)
+                plantSvg += `
+                    <path d="M 115 ${groundY} Q ${light === 'gelap' ? 105 : 115} ${(groundY + topY) / 2} ${curveX} ${topY}"
+                          fill="none" stroke="${stemColor}" stroke-width="${light === 'terang' ? 4.5 : 3}" stroke-linecap="round" />
+                `;
+
+                // Posisi Kotiledon (Epigeal terangkat di tengah batang, Hipogeal tetap di bawah tanah)
+                if (type === 'epigeal') {
+                    const cotyY = groundY - stemPx * 0.48;
+                    const cotyX = light === 'gelap' ? 113 + day * 1.1 : 115;
+                    plantSvg += `
+                        <ellipse cx="${cotyX - 7}" cy="${cotyY}" rx="7" ry="4" transform="rotate(-20 ${cotyX - 7} ${cotyY})" fill="#a3e635" />
+                        <ellipse cx="${cotyX + 7}" cy="${cotyY}" rx="7" ry="4" transform="rotate(20 ${cotyX + 7} ${cotyY})" fill="#a3e635" />
+                    `;
+                } else {
+                    plantSvg += `
+                        <ellipse cx="115" cy="${groundY + 13}" rx="10" ry="6" fill="#ca8a04" stroke="#fef08a" stroke-width="1" />
+                    `;
+                }
+
+                // Daun sejati di pucuk batang
+                if (day >= 2) {
+                    const leafSize = light === 'terang' ? Math.min(18, 6 + day * 1.2) : Math.min(10, 4 + day * 0.6);
+                    plantSvg += `
+                        <ellipse cx="${curveX - leafSize * 0.8}" cy="${topY}" rx="${leafSize}" ry="${leafSize * 0.45}" transform="rotate(-25 ${curveX - leafSize * 0.8} ${topY})" fill="${leafColor}" />
+                        <ellipse cx="${curveX + leafSize * 0.8}" cy="${topY}" rx="${leafSize}" ry="${leafSize * 0.45}" transform="rotate(25 ${curveX + leafSize * 0.8} ${topY})" fill="${leafColor}" />
+                    `;
+                }
+            }
+
+            // Grafik Mini Pertumbuhan (x=245..445, y=35..175)
+            const gx0 = 255, gy0 = 175, gw = 185, gh = 135;
+            const points = heights.map((hVal, dIdx) => {
+                const px = gx0 + (dIdx / 10) * gw;
+                const py = gy0 - (hVal / 30) * gh;
+                return `${px.toFixed(1)},${py.toFixed(1)}`;
+            }).join(' ');
+
+            const curPtX = gx0 + (day / 10) * gw;
+            const curPtY = gy0 - (currentH / 30) * gh;
+
+            document.getElementById('seed-sim-svg').innerHTML = `
+                <!-- Wadah Pengamatan Tanaman -->
+                <rect x="8" y="8" width="215" height="204" rx="12" fill="${skyBg}" stroke="#334155" stroke-width="1.5" />
+                ${sunIcon}
+                <!-- Lapisan Tanah / Kapas -->
+                <rect x="10" y="${groundY}" width="211" height="40" rx="6" fill="${water === 'cukup' ? '#5c4033' : '#92745b'}" />
+                <text x="115" y="198" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="bold">
+                    Media Kapas/Tanah (${waterTxt})
+                </text>
+                ${plantSvg}
+
+                <!-- Panel Grafik Tinggi Batang (cm) vs Hari -->
+                <rect x="232" y="8" width="220" height="204" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+                <text x="342" y="26" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="bold">Grafik Tinggi Batang (cm)</text>
+                <!-- Sumbu X dan Y -->
+                <line x1="${gx0}" y1="${gy0}" x2="${gx0 + gw}" y2="${gy0}" stroke="#94a3b8" stroke-width="1.5" />
+                <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="${gy0 - gh}" stroke="#94a3b8" stroke-width="1.5" />
+                <text x="${gx0 - 5}" y="${gy0}" text-anchor="end" fill="#94a3b8" font-size="9">0</text>
+                <text x="${gx0 - 5}" y="${gy0 - gh * 0.5}" text-anchor="end" fill="#94a3b8" font-size="9">15</text>
+                <text x="${gx0 - 5}" y="${gy0 - gh}" text-anchor="end" fill="#94a3b8" font-size="9">30</text>
+                <text x="${gx0 + gw * 0.5}" y="198" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Hari Pengamatan (0 - 10)</text>
+
+                <!-- Kurva Pertumbuhan -->
+                <polyline fill="none" stroke="${stemColor}" stroke-width="3" points="${points}" />
+                <circle cx="${curPtX}" cy="${curPtY}" r="5.5" fill="#f43f5e" stroke="#ffffff" stroke-width="1.5" />
+                <text x="${Math.min(415, curPtX)}" y="${Math.max(44, curPtY - 10)}" text-anchor="middle" fill="#fef08a" font-size="10" font-weight="bold">
+                    ${fmtID(currentH, 1)} cm
+                </text>
+            `;
+        }
+
+        // =========================================================================
+        // 4. TAB 2 - SIMULASI 2: METAMORFOSIS HEWAN INTERAKTIF
+        // =========================================================================
+        const metamorphData = {
+            kupu: {
+                name: "Kupu-Kupu (Metamorfosis Sempurna / Holometabola)",
+                cycleText: "Telur &rarr; Larva (Ulat) &rarr; Pupa (Kepompong) &rarr; Imago (Kupu-kupu Dewasa)",
+                stages: [
+                    {
+                        label: "Tahap 1: Telur",
+                        title: "Fase 1 — Telur (Ovum Terbuahi)",
+                        desc: "Kupu-kupu betina meletakkan telur-telur kecil di permukaan bawah daun tanaman inang. Di dalam telur terjadi pembelahan sel embrionik hingga siap menetas menjadi larva.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <path d="M 30 110 Q 130 55 230 105 Q 140 145 30 110 Z" fill="#10b981" />
+                                <circle cx="110" cy="95" r="7" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5" />
+                                <circle cx="128" cy="92" r="7" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5" />
+                                <circle cx="145" cy="98" r="7" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5" />
+                                <text x="130" y="152" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="bold">Telur di Permukaan Daun</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 2: Larva (Ulat)",
+                        title: "Fase 2 — Larva (Ulat Pemakan Daun)",
+                        desc: "Larva (ulat) sangat aktif makan dedaunan untuk mengumpulkan cadangan energi dan mengalami beberapa kali pergantian kulit (molting) seiring pertambahan ukuran tubuhnya.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <line x1="25" y1="115" x2="235" y2="115" stroke="#92400e" stroke-width="6" stroke-linecap="round" />
+                                <circle cx="75" cy="100" r="13" fill="#4ade80" />
+                                <circle cx="96" cy="98" r="14" fill="#22c55e" />
+                                <circle cx="118" cy="98" r="14" fill="#4ade80" />
+                                <circle cx="140" cy="98" r="14" fill="#22c55e" />
+                                <circle cx="162" cy="100" r="13" fill="#4ade80" />
+                                <circle cx="182" cy="96" r="14" fill="#facc15" />
+                                <circle cx="187" cy="92" r="3" fill="#0f172a" />
+                                <text x="130" y="152" text-anchor="middle" fill="#fef08a" font-size="12" font-weight="bold">Larva (Ulat) Aktif Makan</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 3: Pupa (Kepompong)",
+                        title: "Fase 3 — Pupa (Kepompong / Krisalis)",
+                        desc: "Ulat membungkus dirinya dalam kepompong (pupa). Pada fase transisi ini ulat berhenti makan, sementara di dalam pupa terjadi perombakan total jaringan tubuh untuk membentuk sayap, antena, dan organ kupu-kupu dewasa.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <line x1="40" y1="30" x2="220" y2="30" stroke="#92400e" stroke-width="6" stroke-linecap="round" />
+                                <line x1="130" y1="30" x2="130" y2="50" stroke="#e2e8f0" stroke-width="2" />
+                                <path d="M 130 50 Q 158 75 148 115 Q 130 135 112 115 Q 102 75 130 50 Z" fill="#d97706" stroke="#fde68a" stroke-width="2" />
+                                <text x="130" y="155" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">Pupa (Kepompong) Menggantung</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 4: Imago (Kupu-kupu)",
+                        title: "Fase 4 — Imago (Kupu-Kupu Dewasa)",
+                        desc: "Kupu-kupu dewasa keluar dari kepompong dengan sayap indah dan alat mulut penghisap (probosis) untuk mengisap nektar bunga serta siap bereproduksi melanjutkan siklus hidup.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <ellipse cx="95" cy="70" rx="36" ry="26" transform="rotate(-20 95 70)" fill="#f43f5e" stroke="#fecdd3" stroke-width="2" />
+                                <ellipse cx="165" cy="70" rx="36" ry="26" transform="rotate(20 165 70)" fill="#f43f5e" stroke="#fecdd3" stroke-width="2" />
+                                <ellipse cx="102" cy="105" rx="26" ry="20" transform="rotate(15 102 105)" fill="#fb923c" stroke="#fed7aa" stroke-width="2" />
+                                <ellipse cx="158" cy="105" rx="26" ry="20" transform="rotate(-15 158 105)" fill="#fb923c" stroke="#fed7aa" stroke-width="2" />
+                                <rect x="126" y="55" width="8" height="62" rx="4" fill="#1e293b" />
+                                <path d="M 128 55 Q 115 35 108 38 M 132 55 Q 145 35 152 38" fill="none" stroke="#fef08a" stroke-width="2" />
+                                <text x="130" y="152" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="bold">Imago (Kupu-Kupu Dewasa)</text>
+                              </svg>`
+                    }
+                ]
+            },
+            belalang: {
+                name: "Belalang (Metamorfosis Tidak Sempurna / Hemimetabola)",
+                cycleText: "Telur &rarr; Nimfa Muda (Tanpa Sayap) &rarr; Nimfa Besar &rarr; Imago (Belalang Bersayap)",
+                stages: [
+                    {
+                        label: "Tahap 1: Telur",
+                        title: "Fase 1 — Telur di Dalam Tanah",
+                        desc: "Belalang betina meletakkan kelompok telur di dalam tanah atau pangkal batang tumbuhan. Telur terlindungi selubung busa yang mengeras hingga menetas menjadi nimfa.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <rect x="30" y="95" width="200" height="45" rx="8" fill="#78350f" />
+                                <ellipse cx="115" cy="115" rx="5" ry="9" fill="#fef08a" />
+                                <ellipse cx="128" cy="118" rx="5" ry="9" fill="#fef08a" />
+                                <ellipse cx="141" cy="114" rx="5" ry="9" fill="#fef08a" />
+                                <text x="130" y="156" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">Kelompok Telur Belalang</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 2: Nimfa Muda",
+                        title: "Fase 2 — Nimfa Muda (Instar Awal)",
+                        desc: "Nimfa yang baru menetas bentuk tubuhnya sudah menyerupai belalang dewasa, namun berukuran kecil, belum memiliki sayap, dan organ reproduksinya belum matang.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <line x1="30" y1="120" x2="230" y2="120" stroke="#10b981" stroke-width="4" />
+                                <ellipse cx="130" cy="102" rx="22" ry="8" fill="#84cc16" />
+                                <circle cx="152" cy="99" r="7" fill="#65a30d" />
+                                <path d="M 122 102 L 112 88 L 106 118" fill="none" stroke="#bef264" stroke-width="2.5" />
+                                <text x="130" y="152" text-anchor="middle" fill="#bef264" font-size="12" font-weight="bold">Nimfa Kecil (Belum Bersayap)</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 3: Nimfa Besar",
+                        title: "Fase 3 — Nimfa Besar (Mengalami Molting)",
+                        desc: "Nimfa mengalami beberapa kali pergantian kulit luar (eksoskeleton / molting) sehingga ukuran tubuhnya membesar dan mulai tampak bakal sayap (kuncup sayap) di punggungnya.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <line x1="30" y1="122" x2="230" y2="122" stroke="#10b981" stroke-width="4" />
+                                <ellipse cx="128" cy="98" rx="34" ry="11" fill="#4ade80" />
+                                <ellipse cx="126" cy="91" rx="14" ry="5" fill="#fef08a" />
+                                <circle cx="162" cy="94" r="9" fill="#22c55e" />
+                                <path d="M 118 98 L 102 76 L 94 120" fill="none" stroke="#86efac" stroke-width="3" />
+                                <text x="130" y="152" text-anchor="middle" fill="#86efac" font-size="12" font-weight="bold">Nimfa Besar dengan Bakal Sayap</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 4: Imago (Dewasa)",
+                        title: "Fase 4 — Imago (Belalang Dewasa Bersayap)",
+                        desc: "Setelah molting terakhir, belalang dewasa memiliki sepasang sayap lengkap untuk terbang dan organ reproduksi yang telah matang. Tidak melewati tahap larva maupun kepompong!",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <line x1="25" y1="125" x2="235" y2="125" stroke="#10b981" stroke-width="4" />
+                                <ellipse cx="125" cy="96" rx="44" ry="12" fill="#16a34a" />
+                                <ellipse cx="115" cy="88" rx="38" ry="8" fill="#a7f3d0" fill-opacity="0.85" />
+                                <circle cx="170" cy="91" r="11" fill="#15803d" />
+                                <path d="M 115 96 L 92 66 L 82 123" fill="none" stroke="#4ade80" stroke-width="3.5" />
+                                <path d="M 176 84 L 196 72" fill="none" stroke="#fef08a" stroke-width="2" />
+                                <text x="130" y="152" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="bold">Imago (Belalang Dewasa Bersayap)</text>
+                              </svg>`
+                    }
+                ]
+            },
+            katak: {
+                name: "Katak (Metamorfosis Sempurna Amfibi)",
+                cycleText: "Telur di Air &rarr; Berudu (Insang) &rarr; Katak Berekor (Kaki Tumbuh) &rarr; Katak Dewasa (Paru-paru)",
+                stages: [
+                    {
+                        label: "Tahap 1: Telur",
+                        title: "Fase 1 — Telur Berlendir di Air",
+                        desc: "Katak bertelur di dalam air tawar. Telur dilindungi lapisan jeli bening agar tidak dimangsa predator dan tetap lembap hingga menetas.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <rect x="25" y="45" width="210" height="85" rx="12" fill="#0284c7" fill-opacity="0.35" />
+                                <circle cx="105" cy="85" r="12" fill="#bae6fd" fill-opacity="0.6" /><circle cx="105" cy="85" r="5" fill="#0f172a" />
+                                <circle cx="132" cy="80" r="12" fill="#bae6fd" fill-opacity="0.6" /><circle cx="132" cy="80" r="5" fill="#0f172a" />
+                                <circle cx="155" cy="92" r="12" fill="#bae6fd" fill-opacity="0.6" /><circle cx="155" cy="92" r="5" fill="#0f172a" />
+                                <text x="130" y="152" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="bold">Telur Katak di Perairan</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 2: Berudu",
+                        title: "Fase 2 — Berudu / Kecebong (Bernapas dengan Insang)",
+                        desc: "Berudu hidup sepenuhnya di air, bergerak dengan ekor panjang, memakan alga/tumbuhan air, dan bernapas menggunakan insang.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <rect x="25" y="45" width="210" height="85" rx="12" fill="#0284c7" fill-opacity="0.35" />
+                                <ellipse cx="145" cy="88" rx="20" ry="13" fill="#475569" />
+                                <path d="M 125 88 Q 95 75 72 88 Q 95 100 125 88 Z" fill="#64748b" />
+                                <circle cx="154" cy="84" r="3" fill="#fef08a" />
+                                <text x="130" y="152" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">Berudu (Bernapas dengan Insang)</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 3: Katak Muda",
+                        title: "Fase 3 — Katak Muda Berekor (4 Kaki Tumbuh)",
+                        desc: "Tumbuh sepasang kaki belakang diikuti kaki depan, ekor mulai memendek karena diserap tubuh, dan insang perlahan berganti menjadi paru-paru serta kulit.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <rect x="25" y="95" width="210" height="38" rx="8" fill="#0284c7" fill-opacity="0.4" />
+                                <ellipse cx="138" cy="85" rx="24" ry="15" fill="#10b981" />
+                                <path d="M 114 88 L 88 94 L 114 94 Z" fill="#059669" />
+                                <path d="M 124 96 L 114 114 M 150 96 L 156 114" stroke="#34d399" stroke-width="4" stroke-linecap="round" />
+                                <circle cx="152" cy="76" r="5" fill="#fef08a" />
+                                <text x="130" y="154" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="bold">Katak Muda Berekor Pendek</text>
+                              </svg>`
+                    },
+                    {
+                        label: "Tahap 4: Katak Dewasa",
+                        title: "Fase 4 — Imago (Katak Dewasa)",
+                        desc: "Ekor telah menghilang sempurna, hidup di dua alam (darat dan air), bernapas menggunakan paru-paru dan kulit yang lembap, serta siap bertelur kembali.",
+                        svg: `<svg viewBox="0 0 260 170" width="100%" height="165">
+                                <ellipse cx="130" cy="118" rx="75" ry="12" fill="#059669" />
+                                <ellipse cx="130" cy="92" rx="28" ry="19" fill="#22c55e" />
+                                <circle cx="118" cy="74" r="6" fill="#fef08a" /><circle cx="118" cy="74" r="2.5" fill="#0f172a" />
+                                <circle cx="142" cy="74" r="6" fill="#fef08a" /><circle cx="142" cy="74" r="2.5" fill="#0f172a" />
+                                <path d="M 105 100 L 92 115 M 155 100 L 168 115" stroke="#4ade80" stroke-width="5" stroke-linecap="round" />
+                                <text x="130" y="154" text-anchor="middle" fill="#86efac" font-size="12" font-weight="bold">Katak Dewasa (Paru-paru &amp; Kulit)</text>
+                              </svg>`
+                    }
+                ]
+            }
+        };
+
+        let activeMetaOrg = 'kupu';
+        let activeMetaStage = 0;
+
+        function selectMetamorphOrg(orgKey) {
+            activeMetaOrg = orgKey;
+            activeMetaStage = 0;
+            ['kupu', 'belalang', 'katak'].forEach(k => {
+                document.getElementById(`org-btn-${k}`).classList.toggle('active', k === orgKey);
+            });
+            renderMetamorphViewer();
+        }
+
+        function selectMetamorphStage(stageIdx) {
+            activeMetaStage = stageIdx;
+            renderMetamorphViewer();
+        }
+
+        function renderMetamorphViewer() {
+            const org = metamorphData[activeMetaOrg];
+            const stepsRow = document.getElementById('meta-steps-row');
+            stepsRow.innerHTML = org.stages.map((st, idx) => `
+                <button class="step-btn ${idx === activeMetaStage ? 'active' : ''}" onclick="selectMetamorphStage(${idx})">
+                    ${st.label}
+                </button>
+            `).join('');
+
+            const curStage = org.stages[activeMetaStage];
+            document.getElementById('meta-viewer').innerHTML = `
+                <div>${curStage.svg}</div>
+                <div>
+                    <span style="display:inline-block; background:rgba(16,185,129,0.2); color:#6ee7b7; padding:0.2rem 0.65rem; border-radius:6px; font-size:0.75rem; font-weight:800; margin-bottom:0.4rem;">
+                        ${org.name}
+                    </span>
+                    <div style="font-size:0.82rem; color:#fef08a; font-weight:700; margin-bottom:0.55rem;">
+                        Urutan Siklus: ${org.cycleText}
+                    </div>
+                    <h3 style="color:#ffffff; margin-bottom:0.35rem;">${curStage.title}</h3>
+                    <p style="font-size:0.87rem; color:#e2e8f0;">${curStage.desc}</p>
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 5. TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR SOAL HOTS & KONSEPTUAL)
+        // =========================================================================
+        const examplesData = [
+            {
+                num: 1,
+                topic: "Perbedaan Pertumbuhan (Kuantitatif) vs Perkembangan (Kualitatif)",
+                q: "Sekelompok siswa kelas IX mengamati tanaman cabai rawit di kebun sekolah selama 8 minggu dan mencatat data berikut:\n(1) Tinggi batang bertambah dari 6 cm menjadi 42 cm.\n(2) Jumlah helai daun bertambah dari 4 helai menjadi 28 helai.\n(3) Pada minggu ke-6 mulai muncul kuncup bunga putih di ketiak daun.\n(4) Diameter pangkal batang membesar dari 0,3 cm menjadi 1,1 cm.\n(5) Pada minggu ke-8 bunga berkembang menjadi buah cabai yang siap dipanen.\n\nKelompokkan data pengamatan tersebut ke dalam peristiwa PERTUMBUHAN dan PERKEMBANGAN beserta alasannya!",
+                konsep: "• Pertumbuhan bersifat kuantitatif (dapat diukur dalam angka panjang/jumlah/diameter) dan irreversibel (tidak dapat balik).\n• Perkembangan bersifat kualitatif, menunjukkan proses menuju kedewasaan/kematangan fungsi reproduksi tumbuhan.",
+                langkah: "• Data (1) tinggi batang 6 cm → 42 cm, data (2) jumlah daun 4 → 28 helai, dan data (4) diameter batang 0,3 cm → 1,1 cm merupakan peristiwa PERTUMBUHAN karena berupa pertambahan ukuran dan jumlah sel secara kuantitatif.\n• Data (3) munculnya bunga dan data (5) terbentuknya buah merupakan peristiwa PERKEMBANGAN karena menandakan tanaman telah mencapai kematangan organ reproduksi (dewasa).",
+                akhir: "Pertumbuhan = nomor (1), (2), dan (4);   Perkembangan = nomor (3) dan (5)."
+            },
+            {
+                num: 2,
+                topic: "Analisis Percobaan Etiolasi & Cara Kerja Hormon Auksin (HOTS)",
+                q: "Rina melakukan percobaan menanam dua pot biji kacang hijau (Pot A dan Pot B) dengan jenis tanah, volume penyiraman air, dan suhu yang sama:\n• Pot A diletakkan di dekat jendela yang terkena cahaya matahari langsung.\n• Pot B diletakkan di dalam lemari tertutup yang gelap gulita.\n\nSetelah 7 hari, rata-rata tinggi kecambah di Pot B adalah 21,5 cm dengan batang kurus melengkung dan daun kuning pucat, sedangkan di Pot A tingginya 10,2 cm dengan batang kokoh dan daun hijau segar. Mengapa kecambah di Pot B jauh lebih tinggi daripada Pot A?",
+                konsep: "Hormon Auksin berperan merangsang pemanjangan sel-sel batang, namun aktivitas hormon auksin akan terhambat/terurai apabila terkena cahaya matahari.",
+                langkah: "1. Pada Pot B (kondisi gelap), hormon auksin tidak terurai oleh cahaya sehingga bekerja maksimal memacu pemanjangan sel-sel batang secara cepat (peristiwa etiolasi).\n2. Namun karena tidak mendapat cahaya untuk proses fotosintesis dan pembentukan klorofil, daun menjadi pucat (kuning) dan batang lemah.\n3. Pada Pot A (tempat terang), sebagian auksin diuraikan oleh cahaya matahari sehingga pemanjangan batang terkendali (lebih pendek tetapi kokoh) dan daun membentuk klorofil berwarna hijau.",
+                akhir: "Karena pada tempat gelap (Pot B) hormon auksin tidak rusak/terhambat oleh cahaya sehingga memacu pemanjangan batang jauh lebih cepat (etiolasi)."
+            },
+            {
+                num: 3,
+                topic: "Tipe Perkecambahan Epigeal vs Hipogeal & Pertumbuhan Sekunder",
+                q: "Perhatikan dua peristiwa berikut:\na. Saat biji kacang kedelai berkecambah, keping bijinya (kotiledon) ikut terangkat ke atas permukaan tanah. Sebaliknya, saat biji jagung berkecambah, keping bijinya tetap tertinggal di dalam tanah. Jelaskan penyebab perbedaan posisi kotiledon tersebut!\nb. Mengapa batang pohon mangga dapat terus membesar diameternya dan membentuk lingkar tahun, sedangkan batang pohon kelapa tidak membentuk lingkar tahun?",
+                konsep: "• Epigeal: pemanjangan ruas batang di bawah kotiledon (hipokotil).\n• Hipogeal: pemanjangan ruas batang di atas kotiledon (epikotil).\n• Pertumbuhan sekunder disebabkan oleh aktivitas meristem lateral (kambium).",
+                langkah: "a. Pada kacang kedelai (perkecambahan epigeal), bagian yang tumbuh memanjang cepat adalah hipokotil sehingga mendorong kotiledon terangkat ke atas permukaan tanah. Pada jagung (perkecambahan hipogeal), bagian yang memanjang adalah epikotil sehingga kotiledon tetap berada di dalam tanah.\nb. Pohon mangga termasuk tumbuhan dikotil yang memiliki jaringan kambium vaskuler (meristem lateral). Pembelahan kambium ke arah dalam membentuk xilem sekunder yang kecepatannya berbeda antara musim hujan dan kemarau sehingga membentuk lingkar tahun. Pohon kelapa (monokotil) tidak memiliki kambium.",
+                akhir: "a. Kacang kedelai mengalami pemanjangan hipokotil (epigeal), sedangkan jagung mengalami pemanjangan epikotil (hipogeal).   b. Pohon mangga memiliki kambium vaskuler, sedangkan kelapa tidak."
+            },
+            {
+                num: 4,
+                topic: "Perbandingan Metamorfosis Sempurna vs Metamorfosis Tidak Sempurna",
+                q: "Seorang petani menemukan dua jenis serangga di kebun sayurannya: ulat bulu (yang kelak menjadi kupu-kupu) dan belalang muda tanpa sayap. Analisislah perbedaan daur hidup kedua serangga tersebut dilihat dari tahapan fasenya dan bentuk tubuh hewan mudanya!",
+                konsep: "• Metamorfosis Sempurna (Holometabola): Telur → Larva → Pupa → Imago.\n• Metamorfosis Tidak Sempurna (Hemimetabola): Telur → Nimfa → Imago.",
+                langkah: "1. Kupu-kupu mengalami metamorfosis sempurna: melalui fase larva (ulat) yang bentuknya sangat berbeda dari induknya, serta mengalami fase istirahat/transisi berupa pupa (kepompong) sebelum menjadi imago.\n2. Belalang mengalami metamorfosis tidak sempurna: tidak melewati fase larva maupun pupa. Telur menetas menjadi nimfa yang bentuknya sudah mirip belalang dewasa, hanya berukuran lebih kecil dan belum bersayap.",
+                akhir: "Kupu-kupu melewati fase larva dan pupa (metamorfosis sempurna), sedangkan belalang langsung dari telur ke nimfa lalu imago tanpa pupa (metamorfosis tidak sempurna)."
+            },
+            {
+                num: 5,
+                topic: "Perkembangan Masa Pubertas & Ciri Kelamin Primer vs Sekunder",
+                q: "Pada masa remaja (usia sekitar 10–15 tahun), manusia memasuki fase pubertas yang ditandai perubahan fisik dan psikologis akibat aktifnya hormon reproduksi. Jelaskan perbedaan antara ciri kelamin primer dan ciri kelamin sekunder pada remaja laki-laki dan perempuan!",
+                konsep: "• Ciri kelamin primer berkaitan langsung dengan pematangan organ reproduksi bagian dalam (produksi sel gamet).\n• Ciri kelamin sekunder adalah perubahan fisik luar tubuh yang membedakan laki-laki dan perempuan.",
+                langkah: "1. Ciri Kelamin Primer (kematangan fungsi organ reproduksi):\n   • Laki-laki: Testis mulai aktif memproduksi sel sperma (ditandai peristiwa mimpi basah).\n   • Perempuan: Ovarium mulai aktif melepaskan sel telur/ovum (ditandai terjadinya menstruasi pertama / menarche).\n\n2. Ciri Kelamin Sekunder (perubahan fisik luar tubuh):\n   • Laki-laki: Tumbuh jakun, suara menjadi lebih berat/membesar, dada membidang, serta tumbuh rambut di ketiak, sekitar kemaluan, dan kumis.\n   • Perempuan: Payudara mulai membesar, pinggul melebar, kulit menjadi lebih halus, serta tumbuh rambut di ketiak dan sekitar kemaluan.",
+                akhir: "Ciri primer = pematangan sel kelamin (mimpi basah / menstruasi); Ciri sekunder = perubahan bentuk fisik luar tubuh."
+            }
+        ];
+
+        function renderExamples() {
+            const container = document.getElementById('examples-container');
+            container.innerHTML = examplesData.map((ex, idx) => `
+                <div class="ex-card">
+                    <div class="ex-head">
+                        <span class="ex-num">Contoh Soal #${ex.num}</span>
+                        <span class="ex-topic">${ex.topic}</span>
+                    </div>
+                    <p class="ex-q-text">${ex.q}</p>
+                    <button class="btn-sol" id="btn-sol-${idx}" onclick="toggleExample(${idx})">
+                        👁️ Lihat Pembahasan Langkah demi Langkah
+                    </button>
+                    <div class="ex-sol-box" id="sol-box-${idx}">
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Konsep Utama:</span>\n${ex.konsep}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Langkah Penyelesaian:</span>\n${ex.langkah}</div>
+                        <div class="sol-step"><span class="sol-lbl">Kesimpulan Jawaban:</span> <span class="final-ans-pill">${ex.akhir}</span></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleExample(idx) {
+            const box = document.getElementById(`sol-box-${idx}`);
+            const btn = document.getElementById(`btn-sol-${idx}`);
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? '🙈 Sembunyikan Pembahasan' : '👁️ Lihat Pembahasan Langkah demi Langkah';
+        }
+
+        let allExamplesVisible = false;
+        function toggleAllExamples() {
+            allExamplesVisible = !allExamplesVisible;
+            document.getElementById('btn-toggle-all').textContent = allExamplesVisible ? 'Sembunyikan Semua' : 'Buka Semua Pembahasan';
+            examplesData.forEach((_, idx) => {
+                const box = document.getElementById(`sol-box-${idx}`);
+                const btn = document.getElementById(`btn-sol-${idx}`);
+                if (allExamplesVisible) {
+                    box.classList.add('open');
+                    btn.textContent = '🙈 Sembunyikan Pembahasan';
+                } else {
+                    box.classList.remove('open');
+                    btn.textContent = '👁️ Lihat Pembahasan Langkah demi Langkah';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 6. TAB 4: LATIHAN SOAL EVALUASI (10 BUTIR PILIHAN GANDA)
+        // =========================================================================
+        const quizData = [
+            {
+                id: 1,
+                q: "Pernyataan berikut ini yang paling tepat membedakan antara pertumbuhan dan perkembangan pada makhluk hidup adalah...",
+                opts: [
+                    "Pertumbuhan bersifat kualitatif dan dapat kembali ke ukuran semula, sedangkan perkembangan bersifat kuantitatif",
+                    "Pertumbuhan dapat diukur dengan angka dan bersifat irreversibel, sedangkan perkembangan merupakan proses pematangan fungsi organ menuju kedewasaan",
+                    "Pertumbuhan hanya terjadi pada tumbuhan, sedangkan perkembangan hanya terjadi pada hewan dan manusia",
+                    "Pertumbuhan berhenti sejak usia balita, sedangkan perkembangan dimulai setelah tumbuhan berbuah"
+                ],
+                ans: 1,
+                exp: "Pertumbuhan bersifat kuantitatif (pertambahan ukuran/volume/jumlah sel yang terukur) dan tidak dapat balik (irreversibel), sedangkan perkembangan bersifat kualitatif menuju kedewasaan fungsi organ."
+            },
+            {
+                id: 2,
+                q: "Perhatikan peristiwa pada tumbuhan berikut:\n(1) Bertambahnya tinggi batang tanaman jagung dari 15 cm menjadi 80 cm\n(2) Munculnya bunga pada tanaman mangga setelah berusia 4 tahun\n(3) Bertambahnya jumlah helai daun pada bibit cabai\n(4) Terbentuknya buah rambutan yang manis dari bakal buah\n\nPeristiwa yang termasuk contoh PERKEMBANGAN ditunjukkan oleh nomor...",
+                opts: ["(1) dan (2)", "(1) dan (3)", "(2) dan (4)", "(3) dan (4)"],
+                ans: 2,
+                exp: "Munculnya bunga (2) dan terbentuknya buah (4) merupakan proses pematangan organ reproduksi (kualitatif) yang menandakan tumbuhan telah dewasa."
+            },
+            {
+                id: 3,
+                q: "Perkecambahan epigeal seperti pada biji kacang hijau ditandai dengan terangkatnya kotiledon ke atas permukaan tanah. Peristiwa ini terjadi karena...",
+                opts: [
+                    "Ruas batang di atas kotiledon (epikotil) tumbuh memanjang lebih cepat daripada hipokotil",
+                    "Ruas batang di bawah kotiledon (hipokotil) tumbuh memanjang mendorong kotiledon ke atas tanah",
+                    "Akar tunggang mendorong seluruh bagian biji keluar dari dalam tanah",
+                    "Biji kacang hijau tidak memiliki cadangan makanan di dalam kotiledon"
+                ],
+                ans: 1,
+                exp: "Pada perkecambahan epigeal, hipokotil (ruas batang di bawah kotiledon) memanjang dengan cepat sehingga mengangkat kotiledon ke atas permukaan tanah."
+            },
+            {
+                id: 4,
+                q: "Batang pohon jati dan pohon mangga dapat tumbuh membesar diameternya serta membentuk lingkaran-lingkaran konsentris (lingkar tahun) pada penampang melintang batangnya. Aktivitas jaringan yang menyebabkan hal tersebut adalah...",
+                opts: [
+                    "Meristem apikal di ujung akar dan ujung batang",
+                    "Jaringan epidermis dan korteks pada daun",
+                    "Meristem lateral (kambium vaskuler) yang membelah membentuk xilem dan floem sekunder",
+                    "Jaringan palisade yang melakukan fotosintesis sepanjang tahun"
+                ],
+                ans: 2,
+                exp: "Pertumbuhan sekunder (membesarnya diameter batang dan terbentuknya lingkar tahun) disebabkan oleh pembelahan sel-sel kambium vaskuler (meristem lateral)."
+            },
+            {
+                id: 5,
+                q: "Seorang siswa meletakkan pot tanaman kacang hijau di sudut ruangan yang hanya mendapat cahaya matahari dari celah ventilasi di sebelah kanan. Setelah 5 hari, ujung batang tanaman tumbuh membelok ke arah datangnya cahaya. Hal ini terjadi karena...",
+                opts: [
+                    "Hormon auksin terkumpul lebih banyak di sisi batang yang gelap sehingga sel-sel di sisi gelap memanjang lebih cepat",
+                    "Hormon asam absisat menarik batang tanaman ke arah sinar matahari",
+                    "Sisi batang yang terkena cahaya membelah dua kali lebih cepat daripada sisi gelap",
+                    "Gas etilen menguap ke arah ventilasi udara sehingga batang ikut tertarik"
+                ],
+                ans: 0,
+                exp: "Cahaya menghambat/menguraikan auksin di sisi terang sehingga konsentrasi auksin lebih tinggi di sisi gelap. Akibatnya sel-sel di sisi gelap memanjang lebih cepat dan batang membengkok ke arah cahaya."
+            },
+            {
+                id: 6,
+                q: "Untuk mempercepat pematangan buah pisang atau mangga yang masih mengkal setelah dipanen, pedagang buah sering memeramnya di dalam wadah tertutup. Hormon tumbuhan yang berperan utama dalam proses pematangan buah tersebut adalah...",
+                opts: ["Asam absisat", "Sitokinin", "Gas etilen", "Auksin"],
+                ans: 2,
+                exp: "Gas etilen merupakan hormon tumbuhan berbentuk gas yang berfungsi mempercepat pematangan buah dan pengguguran daun."
+            },
+            {
+                id: 7,
+                q: "Dalam fase embrionik hewan dan manusia, tahapan ketika zigot membelah berulang kali membentuk bola sel padat seperti buah arbei sebelum membentuk rongga blastosol disebut tahap...",
+                opts: ["Gastrula", "Morula", "Organogenesis", "Blastula"],
+                ans: 1,
+                exp: "Urutan fase embrionik adalah Zigot → Morula (bola sel padat mirip buah arbei) → Blastula (berongga) → Gastrula (3 lapisan embrionik) → Organogenesis."
+            },
+            {
+                id: 8,
+                q: "Perhatikan daftar hewan berikut:\n(1) Kupu-kupu\n(2) Belalang\n(3) Nyamuk\n(4) Kecoa\n(5) Katak\n\nKelompok hewan yang mengalami METAMORFOSIS SEMPURNA (melewati fase larva dan/atau pupa) ditunjukkan oleh nomor...",
+                opts: [
+                    "(1), (2), dan (4)",
+                    "(1), (3), dan (5)",
+                    "(2), (3), dan (4)",
+                    "(2), (4), dan (5)"
+                ],
+                ans: 1,
+                exp: "Kupu-kupu (1), nyamuk (3), dan katak (5) mengalami metamorfosis sempurna, sedangkan belalang (2) dan kecoa (4) mengalami metamorfosis tidak sempurna (telur → nimfa → imago)."
+            },
+            {
+                id: 9,
+                q: "Perbedaan mendasar antara nimfa pada metamorfosis tidak sempurna dengan larva pada metamorfosis sempurna adalah...",
+                opts: [
+                    "Nimfa hidup di dalam air menggunakan insang, sedangkan larva selalu hidup di darat",
+                    "Nimfa bentuk tubuhnya sudah menyerupai hewan dewasa (hanya belum bersayap), sedangkan larva bentuknya sangat berbeda dari hewan dewasa",
+                    "Nimfa akan berubah menjadi kepompong, sedangkan larva langsung menjadi hewan dewasa",
+                    "Nimfa tidak mengalami pergantian kulit, sedangkan larva tidak pernah makan"
+                ],
+                ans: 1,
+                exp: "Nimfa (seperti anak belalang/kecoa) sudah mirip dengan induknya namun berukuran kecil dan belum bersayap, sedangkan larva (seperti ulat/jentik nyamuk) sangat berbeda dari bentuk dewasanya."
+            },
+            {
+                id: 10,
+                q: "Perubahan berikut ini yang termasuk CIRI KELAMIN PRIMER pada masa pubertas manusia adalah...",
+                opts: [
+                    "Tumbuhnya jakun dan suara membesar pada remaja laki-laki",
+                    "Pinggul melebar dan payudara membesar pada remaja perempuan",
+                    "Dimulainya produksi sel sperma (mimpi basah) pada laki-laki dan ovulasi (menstruasi) pada perempuan",
+                    "Tumbuhnya rambut di ketiak dan bertambahnya tinggi badan secara pesat"
+                ],
+                ans: 2,
+                exp: "Ciri kelamin primer berkaitan langsung dengan pematangan fungsi organ reproduksi dalam menghasilkan sel kelamin (mimpi basah pada laki-laki dan menstruasi pada perempuan)."
+            }
+        ];
+
+        let userChoices = new Array(quizData.length).fill(null);
+        let quizGraded = false;
+
+        function renderJumpBar() {
+            const bar = document.getElementById('q-jump-bar');
+            const title = `<span style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-right: 0.3rem;">Navigasi Nomor:</span>`;
+            const dots = quizData.map((q, idx) => {
+                let cls = 'q-dot';
+                if (!quizGraded) {
+                    if (userChoices[idx] !== null) cls += ' answered';
+                } else {
+                    cls += userChoices[idx] === q.ans ? ' ok' : ' bad';
+                }
+                return `<button class="${cls}" onclick="jumpToQ(${idx})">${q.id}</button>`;
+            }).join('');
+            bar.innerHTML = title + dots;
+        }
+
+        function jumpToQ(idx) {
+            const el = document.getElementById(`quiz-item-${idx}`);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-list-container');
+            const letters = ['A', 'B', 'C', 'D'];
+
+            container.innerHTML = quizData.map((item, qIdx) => {
+                const chosen = userChoices[qIdx];
+
+                return `
+                    <div class="quiz-card" id="quiz-item-${qIdx}">
+                        <div class="quiz-top">
+                            <div class="quiz-num-label">
+                                <span>${item.id}</span>
+                                Butir Soal Nomor ${item.id}
+                            </div>
+                            ${chosen !== null && !quizGraded ? '<span style="font-size: 0.74rem; font-weight: 700; color: #059669;">✓ Terpilih</span>' : ''}
+                        </div>
+                        <p class="quiz-q">${item.q}</p>
+                        <div class="opts-col">
+                            ${item.opts.map((optStr, oIdx) => {
+                                let cls = 'opt-btn';
+                                let badge = '';
+
+                                if (!quizGraded) {
+                                    if (chosen === oIdx) cls += ' selected';
+                                } else {
+                                    if (oIdx === item.ans) {
+                                        cls += ' correct';
+                                        badge = '✅ Kunci Jawaban';
+                                    } else if (chosen === oIdx && chosen !== item.ans) {
+                                        cls += ' wrong';
+                                        badge = '❌ Jawabanmu';
+                                    }
+                                }
+
+                                return `
+                                    <button class="${cls}" onclick="pickOption(${qIdx}, ${oIdx})" ${quizGraded ? 'disabled' : ''}>
+                                        <span class="opt-left">
+                                            <span class="opt-letter">${letters[oIdx]}</span>
+                                            <span>${optStr}</span>
+                                        </span>
+                                        ${badge ? `<span style="font-size: 0.78rem; font-weight: 800; white-space: nowrap;">${badge}</span>` : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${quizGraded ? `
+                            <div class="quiz-exp ${chosen === item.ans ? 'is-ok' : ''}">
+                                <strong>${chosen === item.ans ? '🎉 Jawaban Benar!' : `💡 Kunci: ${letters[item.ans]} • Pembahasan Singkat:`}</strong><br>
+                                ${item.exp}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            const doneCount = userChoices.filter(x => x !== null).length;
+            document.getElementById('quiz-progress-lbl').textContent = `${doneCount} / 10`;
+            renderJumpBar();
+        }
+
+        function pickOption(qIdx, oIdx) {
+            if (quizGraded) return;
+            userChoices[qIdx] = oIdx;
+            document.getElementById('quiz-warn').style.display = 'none';
+            renderQuiz();
+        }
+
+        function gradeQuiz() {
+            const firstUnanswered = userChoices.findIndex(x => x === null);
+            if (firstUnanswered !== -1) {
+                const warn = document.getElementById('quiz-warn');
+                warn.style.display = 'block';
+                warn.textContent = `⚠️ Soal nomor ${firstUnanswered + 1} belum dijawab. Silakan lengkapi seluruh 10 soal terlebih dahulu!`;
+                jumpToQ(firstUnanswered);
+                const card = document.getElementById(`quiz-item-${firstUnanswered}`);
+                card.style.borderColor = '#d97706';
+                setTimeout(() => { card.style.borderColor = '#e2e8f0'; }, 2000);
+                return;
+            }
+
+            quizGraded = true;
+            let rightCount = 0;
+            quizData.forEach((item, idx) => {
+                if (userChoices[idx] === item.ans) rightCount++;
+            });
+
+            const wrongCount = quizData.length - rightCount;
+            const totalScore = rightCount * 10;
+
+            const nama = document.getElementById('siswa-nama').value.trim() || 'Siswa Kelas IX';
+            const kelas = document.getElementById('siswa-kelas').value.trim() || '-';
+
+            document.getElementById('result-score').textContent = totalScore;
+            document.getElementById('result-student').textContent = `Nama Siswa: ${nama}  |  Kelas: ${kelas}`;
+            document.getElementById('result-stats').textContent = `✅ Jawaban Benar: ${rightCount} soal   •   ❌ Jawaban Salah: ${wrongCount} soal`;
+
+            let predikat = 'Terus Semangat Berlatih!';
+            if (totalScore >= 90) predikat = '🏆 Predikat: SANGAT BAIK (Tuntas Istimewa)';
+            else if (totalScore >= 75) predikat = '🌟 Predikat: BAIK (Tuntas KKM)';
+            else predikat = '📘 Predikat: PERLU PEMBINAAN (Pelajari Pembahasan di Bawah)';
+
+            document.getElementById('result-predikat').textContent = predikat;
+            document.getElementById('result-banner').classList.add('show');
+            document.getElementById('btn-submit-eval').disabled = true;
+
+            renderQuiz();
+            document.getElementById('result-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetQuiz() {
+            userChoices = new Array(quizData.length).fill(null);
+            quizGraded = false;
+            document.getElementById('result-banner').classList.remove('show');
+            document.getElementById('quiz-warn').style.display = 'none';
+            document.getElementById('btn-submit-eval').disabled = false;
+            renderQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 7. INISIALISASI HALAMAN SAAT DIMUAT
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            renderPlantFactors();
+            renderAnimalConcepts();
+            updateSeedSimulation();
+            selectMetamorphOrg('kupu');
+            renderExamples();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
